@@ -21,7 +21,7 @@ Sou uma estudante de Ciência da Computação, formada pelo ensino técnico em R
   <a href="https://github.com/LaraAlmeidaIngrid" target="_blank">
     <img align="center" alt="Github" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
   </a>
-  <a href="www.linkedin.com/in/lara-ingrid-rocha-almeida" target="_blank">
+  <a href="https://www.linkedin.com/in/lara-ingrid-rocha-almeida" target="_blank">
     <img align="center" alt="Linkedin" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg">
   </a>
 </div>
